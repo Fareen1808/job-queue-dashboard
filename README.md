@@ -11,6 +11,18 @@ Backend: **Java 17 + Spring Boot** (in-memory queue, real worker threads).
 Frontend: **React + Vite**, custom dark "ops console" UI (no component
 library, no default theme).
 
+##Live Demo
+
+### Frontend
+https://job-queue-dashboard-chi.vercel.app
+
+### Backend API
+https://jobq.up.railway.app
+
+### GitHub Repository
+https://github.com/Fareen1808/job-queue-dashboard
+
+
 ## Why this exists
 
 "How do you guarantee exactly-once processing?" is a question you can answer
